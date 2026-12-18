@@ -19,6 +19,7 @@
 ///3.3.7 内部去掉SFOtaV3ImageID依赖，便于外部自定义ImageID
 ///3.3.8 增加心跳帧
 ///3.3.9 投屏sdk从SifliOtaSDK独立
-static NSString * const kSol2ModelVersion = @"3.3.9";
+///3.3.10 保持最低支持iOS13.0
+static NSString * const kSol2ModelVersion = @"3.3.10";
 
 #endif /* VersionConstant_h */
