@@ -82,7 +82,7 @@
 		</data>
 		<key>Headers/SFOtaV3DfuImageFileStartRequest.h</key>
 		<data>
-		9jJc2yxAX87/7i3THGOum+vWtvc=
+		RNXgzfHvNi7rPMbLzS3hBkx9eXw=
 		</data>
 		<key>Headers/SFOtaV3DfuLoseCheckAcceptRequest.h</key>
 		<data>
@@ -162,7 +162,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		x0t0TBwVfL67Kc+ULtgOQshQRYY=
+		OiAkqKOW6GqR3Fa94gwWFBlEEEU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -308,7 +308,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ip02LTdMNXQKu7vbp3R3fUT75SJc6wgLtc/zrziy5+8=
+			XQqogdhjE/f9vdZLjRoZqclkAg/i125oRA1aulbDsFY=
 			</data>
 		</dict>
 		<key>Headers/SFOtaV3DfuLoseCheckAcceptRequest.h</key>

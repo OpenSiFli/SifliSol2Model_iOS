@@ -15,14 +15,14 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic,assign)uint32_t fileLength;
 @property(nonatomic,assign)uint32_t sliceCount;
 @property(nonatomic,assign)uint16_t imageId;
-@property(nonatomic,assign)uint32_t targetAddress;
+@property(nonatomic,copy)NSData *targetAddressData;
 @property(nonatomic,assign)BOOL resumeStatus;
 
 - (instancetype)initWithFileType:(SFOtaV3DfuFileType)fileType
                       fileLength:(uint32_t)fileLength
                       sliceCount:(uint32_t)sliceCount
                          imageId:(uint16_t)imageId
-                   targetAddress:(uint32_t)targetAddress
+                   targetAddress:(NSData *)targetAddressData
                     resumeStatus:(BOOL)resumeStatus;
 @end
 

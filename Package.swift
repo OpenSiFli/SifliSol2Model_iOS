@@ -7,7 +7,7 @@ import PackageDescription
 let package = Package(
     name: "SifliSol2Model",
     platforms: [
-        .iOS(.v12),
+        .iOS(.v15),
         .macOS(.v10_15)
     ],
     products: [
@@ -15,7 +15,12 @@ let package = Package(
             name: "SifliSol2Model",
             targets: ["SifliSol2Model"]),
     ],
-
+    dependencies: [
+        .package(
+            url: "https://github.com/OpenSiFli/SifliOCore.git",
+            .upToNextMajor(from: "2.2.7")
+        )
+    ],
     targets: [
         .binaryTarget(
             name: "SifliSol2Model",
